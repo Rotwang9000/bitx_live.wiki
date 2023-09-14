@@ -11,24 +11,29 @@ Uses Thorswap Swapkit for the actual swapping so you know that is safe, but alwa
 Current version will be full of bugs, use at your own risk.
 
 Here's the list of things to dev, not in specific order
-
-* Private EthBtc auto conversions *working*
+* Part Done:
+* Private EthBtc auto conversions
 * Fee calculations for max transfer 
-* permit sending if expected amount is possible with balance
 * QR code reading 
+* Stablecoin destination
+* "pay me" links 
+
+* Soon (in no real order):
 * enable streaming swaps
 * same/same token handling
-* Stablecoin destination 
-* Hosted version 
-* Callback on transaction complete
-* API (access control by token? Airdrop?) 
+* Hosted version "On-Chain" (but not strictly decentralised - permits swaps after browser closed)
+* Callback on transaction complete (and other steps)
+* API (access control by token? Airdrop to prev users?) 
 * Other chains 
-* Other ETH tokens 
+* Other ETH tokens (with permissions)
 * Plugins for shopify, woocommerce, chrome. 
-* Metamask/walletconnect connections
-* "pay me" links 
 * Bots: telegram, x
 * Address book for when logged in by PWA or wallet. 
 * Triggers (webhook, price(Inc gas) , time) 
 * multiple receivers
-* multiple input coins
+* Multiple inputs
+* Metamask/walletconnect connections
+
+* later
+Savings 
+Loans but possibly renamed like "Amplify" or such
