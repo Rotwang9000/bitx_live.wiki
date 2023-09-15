@@ -39,3 +39,4 @@ Here's the list of things to dev, not in specific order
 ## later
 * Savings 
 * Loans but possibly renamed like "Amplify" or such
+* Make use of Memoless
