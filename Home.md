@@ -19,14 +19,15 @@ Here's the list of things to dev, not in specific order
 * "pay me" links 
 
 * Soon (in no real order):
-* enable streaming swaps
 * same/same token handling
 * Hosted version "On-Chain" (but not strictly decentralised - permits swaps after browser closed)
+* transacion IDs, work for both hosted and private version so receivers can set up a payment page and track payment(s)
 * Callback on transaction complete (and other steps)
 * API (access control by token? Airdrop to prev users?) 
 * Other chains 
 * Other ETH tokens (with permissions)
 * Plugins for shopify, woocommerce, chrome. 
+* enable streaming swaps
 * Bots: telegram, x
 * Address book for when logged in by PWA or wallet. 
 * Triggers (webhook, price(Inc gas) , time) 
