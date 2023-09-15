@@ -11,14 +11,15 @@ Uses Thorswap Swapkit for the actual swapping so you know that is safe, but alwa
 Current version will be full of bugs, use at your own risk.
 
 Here's the list of things to dev, not in specific order
-* Part Done:
+
+## Part Done:
 * Private EthBtc auto conversions
 * Fee calculations for max transfer 
 * QR code reading 
 * Stablecoin destination
 * "pay me" links 
 
-* Soon (in no real order):
+## Soon (in no real order):
 * same/same token handling
 * Hosted version "On-Chain" (but not strictly decentralised - permits swaps after browser closed)
 * transacion IDs, work for both hosted and private version so receivers can set up a payment page and track payment(s)
@@ -35,6 +36,6 @@ Here's the list of things to dev, not in specific order
 * Multiple inputs
 * Metamask/walletconnect connections
 
-* later
-Savings 
-Loans but possibly renamed like "Amplify" or such
+## later
+* Savings 
+* Loans but possibly renamed like "Amplify" or such
