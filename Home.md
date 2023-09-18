@@ -18,9 +18,10 @@ Here's the list of things to dev, not in specific order
 * QR code reading 
 * Stablecoin destination
 * "pay me" links 
+* same/same token handling
+
 
 ## Soon (in no real order):
-* same/same token handling
 * Hosted version "On-Chain" (but not strictly decentralised - permits swaps after browser closed)
 * transacion IDs, work for both hosted and private version so receivers can set up a payment page and track payment(s)
 * Callback on transaction complete (and other steps)
@@ -35,6 +36,7 @@ Here's the list of things to dev, not in specific order
 * multiple receivers
 * Multiple inputs
 * Metamask/walletconnect connections
+* Sending ETH tokens using custom contract
 
 ## later
 * Savings 
