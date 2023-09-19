@@ -12,7 +12,7 @@ Current version will be full of bugs, use at your own risk.
 
 Here's the list of things to dev, not in specific order
 
-## Part Done:
+## Done (or at least live in some way):
 * Private EthBtc auto conversions
 * Fee calculations for max transfer 
 * QR code reading 
@@ -37,6 +37,7 @@ Here's the list of things to dev, not in specific order
 * Multiple inputs
 * Metamask/walletconnect connections
 * Sending ETH tokens using custom contract
+* Revenue Share
 
 ## later
 * Savings 
