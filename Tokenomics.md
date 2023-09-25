@@ -1,7 +1,3 @@
-Of course! Here's a refined tokenomics breakdown based on the contract we've discussed:
-
----
-
 ### **BitX Tokenomics**
 
 ---
