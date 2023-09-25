@@ -1,16 +1,12 @@
-Welcome to the bitx_live wiki!
+Welcome to BitX
+BitX simplifies the way you handle crypto. With our platform, you can easily send and receive any cryptocurrency, and if the person on the other end prefers a different coin, no problem – we seamlessly integrate with THORChain to handle the conversion.
+
+Choose the way you want to interact with BitX: opt for the decentralized experience of our on-chain version or use our hosted version for added convenience.
+
+Start your straightforward crypto journey with BitX today.
 
 
-Basic Idea: Pay with whatever you have as whatever someone wants.
-Automated as much as possible.
-No Click Payments.
-Integration plugins.
-
-Uses Thorswap Swapkit for the actual swapping so you know that is safe, but always remember to copy the code in case the page reloads or something.
-
-Current version will be full of bugs, use at your own risk.
-
-Here's the list of things to dev, not in specific order
+Here's the development queue, in no specific order
 
 ## Done (or at least live in some way):
 * Private EthBtc auto conversions
