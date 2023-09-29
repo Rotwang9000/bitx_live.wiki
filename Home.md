@@ -18,7 +18,7 @@ Here's the development queue, in no specific order
 
 
 ## Soon (in no real order):
-* Airdrop TG bot
+* Token things: Direct purchase, Airdrop TG bot.
 * Hosted version "On-Chain" (but not strictly decentralised - permits swaps after browser closed)
 * transacion IDs, work for both hosted and private version so receivers can set up a payment page and track payment(s)
 * Callback on transaction complete (and other steps)
