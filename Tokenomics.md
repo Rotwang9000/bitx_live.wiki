@@ -8,24 +8,30 @@
 
 #### **Distribution:**
 
-- **Initial Mint**: 1,000,000 BITX (all tokens initially minted to the deployer's address).
+- **Initial Mint**: 1,000,000 BITX (all tokens initially minted to the contract address).
 - **Sale Pool**: 500,000 BITX (50% of total supply available for purchase at a fixed rate).
-- **Airdrop**: (Specified amount, e.g., 100 BITX per eligible address). The airdrop is claimable by a select list of participants.
+- **Airdrop**: 250,000 BITX. The airdrop is claimable by a select list of participants.
+
+#### Taxes:**
+
+- None.
 
 ---
 
 #### **Staking:**
 
 - **Stake BITX**: Users can stake their BITX tokens directly within the contract.
-- **Early Unstaking Penalty**: An early unstake, done before 30 days of staking, will result in a 10% penalty.
-- **Staking Benefits**: Stakers are eligible for certain benefits, like revenue sharing, which will be distributed proportionally to the staked amount.
+- **Early Unstaking Penalty**: An early unstake, done before 15 days of staking, will result in a 8% penalty.
+- **Staking Benefits**: Stakers are eligible for certain benefits, like revenue sharing, which will be distributed proportionally to the staked amount sporadically. 
 
 ---
 
 #### **Fixed Rate Sale:**
 
-- **Rate**: The price of BITX tokens will be fixed during the sale period (e.g., 1 ETH = X BITX).
+- **Rate**: The price of BITX tokens will be fixed during the sale period, Price Per Token: 0.001 ETH with a bonus 10% per ETH, max 100% Bonus
 - **Purchase Limit**: To ensure fair distribution, there's a cap on the maximum amount a single address can purchase during the sale.
+
+Usage: To provide liquidity and enable the future development and expansion of our ecosystem. Some to rewards to stakers.
 
 ---
 
@@ -33,6 +39,8 @@
 
 - **Eligibility**: A select list of addresses are eligible for the airdrop. The list will be decided based on certain criteria or promotions (e.g., Twitter competition, holders of another token, etc.).
 - **Claiming**: Eligible addresses must manually claim their airdrop. Those not on the list will be notified of their ineligibility but will have the option to purchase BITX tokens at the fixed rate.
+
+Register for the airdrop at: https://t.me/BitxLiveBot
 
 ---
 
@@ -44,7 +52,3 @@
 ---
 
 **Note**: Always ensure that you understand the risks involved when participating in token sales, staking, or any cryptocurrency-related activities.
-
----
-
-This is a general tokenomics breakdown, and you can adjust the numbers, percentages, and details as required. Ensure to provide all necessary disclaimers and details on the website to ensure users understand the mechanism and risks.
