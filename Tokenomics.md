@@ -12,7 +12,7 @@
 - **Sale Pool**: 500,000 BITX (50% of total supply available for purchase at a fixed rate).
 - **Airdrop**: 250,000 BITX. The airdrop is claimable by a select list of participants.
 
-#### Taxes:**
+#### **Taxes:**
 
 - None.
 
