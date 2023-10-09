@@ -28,8 +28,8 @@
 
 #### **Fixed Rate Sale:**
 
-- **Rate**: The price of BITX tokens will be fixed during the sale period, Price Per Token: 0.00025 ETH with a bonus 10% per ETH, max 100% Bonus
-- **Purchase Limit**: To ensure fair distribution, there's a cap on the maximum amount a single address can purchase during the sale.
+- **Rate**: The price of BITX tokens will be fixed during the sale period, Price Per Token: 0.00025 ETH (during promotion) with a bonus 10% per ETH, max 100% Bonus
+- **Purchase Limit**: To ensure fair distribution, there's a cap on the maximum amount a single address can purchase during the sale and a maximum 500,000 tokens for sale.
 
 Usage: To provide liquidity and enable the future development and expansion of our ecosystem. Some to rewards to stakers.
 
