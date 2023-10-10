@@ -5,6 +5,7 @@ Choose the way you want to interact with BitX: opt for the decentralized experie
 ### [Try it Now](https://bitx.cx) 
 ...or use our hosted version for added convenience (still in development)
 
+[Tokenomics](https://github.com/Rotwang9000/bitx_live/wiki/Tokenomics)
 
 Here's the development queue, in no specific order
 
@@ -15,17 +16,17 @@ Here's the development queue, in no specific order
 * Stablecoin destination
 * "pay me" links 
 * same/same token handling
+* Token things: Direct purchase, Airdrop TG bot.
+* enable streaming swaps
 
 
 ## Soon (in no real order):
-* Token things: Direct purchase, Airdrop TG bot.
 * Hosted version "On-Chain" (but not strictly decentralised - permits swaps after browser closed)
 * transacion IDs, work for both hosted and private version so receivers can set up a payment page and track payment(s)
 * Callback on transaction complete (and other steps)
 * More chains 
 * Other ETH tokens (with permissions) - on "on-chain" site, and conversion/unwrapping mini-site.
 * Plugins for shopify, woocommerce, chrome. 
-* enable streaming swaps
 * API (access control by token? Airdrop to prev users?) 
 * Bots: telegram, x
 * Address book for when logged in by PWA or wallet. 
