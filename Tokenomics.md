@@ -20,7 +20,7 @@
 
 #### **Staking:**
 
-- **Stake BITX**: Users can stake their BITX tokens directly within the contract.
+- **Stake BITX**: Users can stake their BITX tokens directly within the contract for revenue share bonuses.
 - **Early Unstaking Penalty**: An early unstake, done before 15 days of staking, will result in a 8% penalty.
 - **Staking Benefits**: Stakers are eligible for certain benefits, like revenue sharing, which will be distributed proportionally to the staked amount sporadically. 
 
