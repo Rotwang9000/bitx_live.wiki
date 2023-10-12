@@ -1,6 +1,10 @@
 # Welcome to BitX
 BitX simplifies the way you handle crypto. With our platform, you can easily send and receive any cryptocurrency, and if the person on the other end prefers a different coin, no problem – we seamlessly integrate with THORChain to handle the conversion.
 
+...all without connecting your wallet. 
+
+Simply send your chosen token or coin to the provided address and it'll get converted and sent to the receiver automatically.
+
 Choose the way you want to interact with BitX: opt for the decentralized experience of our on-chain version:
 ### [Try it Now](https://bitx.cx) 
 ...or use our hosted version for added convenience (still in development)
