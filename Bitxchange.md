@@ -19,7 +19,7 @@ Bitxchange is a smart contract that allows users to swap ERC20 tokens for ETH. T
 In this mode, the contract pays for the gas fees. The fee structure is as follows:
 
 - **Base Fee**: 0.75% of the swapped amount.
-- **Gas Fee**: The contract covers the gas cost, which is then deducted from the received ETH.
+- **Gas Charge**: The contract covers the gas cost, which is then deducted from the received ETH (Not sent to $bitx stakers)
 - **Fee-Free Zone**: If the received ETH is between the minimum amount you specify (`minAmountOut`) and the expected amount, this portion is returned to you fee-free.
 - **Bonus**: If the received ETH exceeds the expected amount, 60% of the excess is returned to the user fee-free, while the contract takes a 40% fee on the excess.
 
