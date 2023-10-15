@@ -11,7 +11,7 @@ Bitxchange is a smart contract that allows users to swap ERC20 tokens for ETH. T
 1. **Contract-Pays-Gas**: The contract pays for the gas fees, and users are charged a nominal fee for the service. The fee is deducted from the received ETH, allowing users to swap tokens even with zero ETH in their wallet.
 2. **User-Pays-Gas**: Users pay for their own gas fees, offering more flexibility for smaller transactions.
 
-### [🌟 90% of All Fees Go to $Bitx Token Stakers Automatically 🌟](https://token.bitx.cx)
+### [🌟 90% of Fees Go to $Bitx Token Stakers Automatically 🌟](https://token.bitx.cx)
 
 ### Fee Structure: "0.75% plus gas*"
 
@@ -26,7 +26,7 @@ In this mode, the contract pays for the gas fees. The fee structure is as follow
 \* The gas fee is estimated and deducted from the minimum amount of ETH you specify you'd like to receive (`minAmountOut`).
 
 ##### Why the Fee-Free Zone?
-The Fee-Free Zone encourages users to set a lower `minAmountOut`, making the swap more likely to succeed when the contract is paying for gas. This benefits both the user and the contract.
+The Fee-Free Zone encourages users to set a lower `minAmountOut`, making the swap more likely to succeed when the contract is paying for gas. This benefits both the user and the contract, but does risk the swap being front-ran and a lower amount received.
 
 ##### Example 1: Swap Yields Expected Amount
 Let's say you swap tokens and the expected ETH output is 1 ETH. You set `minAmountOut` to 0.95 ETH. The swap yields exactly 1 ETH:
