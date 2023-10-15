@@ -24,3 +24,35 @@ In this mode, the contract pays for the gas fees. The fee structure is as follow
 - **Bonus**: If the received ETH exceeds the expected amount, 60% of the excess is returned to the user fee-free, while the contract takes a 40% fee on the excess.
 
 \* The gas fee is estimated and deducted from the minimum amount of ETH you specify you'd like to receive (`minAmountOut`).
+
+##### Why the Fee-Free Zone?
+The Fee-Free Zone encourages users to set a lower `minAmountOut`, making the swap more likely to succeed when the contract is paying for gas. This benefits both the user and the contract.
+
+##### Example 1: Swap Yields Expected Amount
+Let's say you swap tokens and the expected ETH output is 1 ETH. You set `minAmountOut` to 0.95 ETH. The swap yields exactly 1 ETH:
+
+- Base Fee: 0.0075 ETH (0.75% of 1 ETH)
+- Fee-Free Zone: 0.05 ETH (1 ETH - 0.95 ETH)
+- Total Fee: 0.0075 ETH (Base Fee)
+- You receive: 0.9925 ETH (1 ETH - 0.0075 ETH)
+
+##### Example 2: Swap Yields More Than Expected
+You swap tokens and the expected ETH output is 1 ETH. You set `minAmountOut` to 0.95 ETH. The swap yields 1.1 ETH:
+
+- Base Fee: 0.0075 ETH (0.75% of 1.1 ETH)
+- Excess Amount: 0.1 ETH (1.1 ETH - 1 ETH expected)
+- Bonus Fee on Excess: 0.04 ETH (40% of 0.1 ETH)
+- Total Fee: 0.0475 ETH (Base Fee + Bonus Fee)
+- You receive: 1.0525 ETH (1.1 ETH - 0.0475 ETH)
+
+#### User-Pays-Gas
+In this mode, users pay for their own gas fees. The fee structure is simpler:
+
+- **Base Fee**: 0.75% of the swapped amount.
+
+##### Example
+If you swap tokens for 1 ETH:
+
+- Base Fee: 0.0075 ETH (0.75% of 1 ETH)
+- You receive: 0.9925 ETH (1 ETH - 0.0075 ETH)
+
