@@ -29,6 +29,7 @@ Here's the development queue, in no specific order
 * transacion IDs, work for both hosted and private version so receivers can set up a payment page and track payment(s)
 * Callback on transaction complete (and other steps)
 * More chains 
+* Swap pooling - Keep pots of popular assets to avoid swapping fees to facilitate micro-payments
 * Other ETH tokens (with permissions) - on "on-chain" site, and conversion/unwrapping mini-site.
 * Plugins for shopify, woocommerce, chrome. 
 * API (access control by token? Airdrop to prev users?) 
